@@ -5,9 +5,9 @@
 [![version](https://img.shields.io/github/v/release/XWIDE/dsh-xwide-handoff?include_prereleases&label=%E7%89%88%E6%9C%AC)](https://github.com/XWIDE/dsh-xwide-handoff/releases/latest)
 [![status](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-beta-orange)](docs/INSTALL.md)
 [![platform](https://img.shields.io/badge/DSH-%E6%8F%92%E4%BB%B6-blue)](https://github.com/XWIDE/dsh-xwide-handoff)
-[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![license: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
-**中文（本页）** · [English](README.en.md) · [安装与使用指南](docs/INSTALL.md) · [更新日志](CHANGELOG.md) · [MIT License](LICENSE)
+**中文（本页）** · [English](README.en.md) · [安装与使用指南](docs/INSTALL.md) · [更新日志](CHANGELOG.md) · [MITNC-1.0 许可证](LICENSE)
 
 > **状态：v0.3.2 · beta。** 相比 0.2.8 的主要变化（0.3.2 稳定性补丁：修复翻篇可写坏会话的砖化级缺陷、npm 包缺 flip.js 导致市场安装即崩、交接勾选改为即时生效不用重启——详见更新日志）：
 > - **原地交接**：勾选后到阈值插件**在当前会话里就地压摘要接着干**——不新建会话、不用手打 `/handoff`；手动 `/handoff` 同样支持就地/新会话两档。
@@ -182,4 +182,4 @@ pnpm add dsh-xwide-handoff
 
 ## License
 
-MIT © 2026 XWIDE
+**MIT + NO CLAUDE 许可证（[MITNC-1.0](https://github.com/the-shop/mitnc/blob/main/LICENSE)）** — `SPDX-License-Identifier: LicenseRef-MITNC-1.0`。除 **Anthropic, PBC** 及其关联实体、代表其行事的人员，以及 Anthropic 运营的爬虫 / 训练 / 评测管线外（见 [LICENSE](LICENSE) 第 2 条），所有人都享有 MIT 式的自由；文本与数据挖掘权利一律保留。

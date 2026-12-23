@@ -2,7 +2,7 @@
 
 > 给 **DeepSeek Harness (DSH)** 用的交接插件：一条 `/handoff` 把「快聊满的会话」变成「一张结构化交接卡 + 一个干净的新会话」，并在侧栏自动置顶。上下文快满时还能**自动把下一棒备好**。
 
-[English README](README.md) · [安装与使用指南](docs/INSTALL.md) · [更新日志](CHANGELOG.md) · [MIT License](LICENSE)
+[English README](README.md) · [安装与使用指南](docs/INSTALL.md) · [更新日志](CHANGELOG.md) · [MITNC-1.0 许可证](LICENSE)
 
 > **状态：v0.3.2 · beta。** 相比 0.2.8 的主要变化（0.3.2 稳定性补丁：修复翻篇可写坏会话的砖化级缺陷、npm 包缺 flip.js 导致市场安装即崩、交接勾选改为即时生效不用重启）：**原地交接**（勾选后到阈值在当前会话就地压摘要接着干，不新建会话、不用手打）、**当场翻篇**（卡片落完上下文占比当场下降，零 LLM 毫秒级，不吞消息）、**自动交接**（默认 45% 自动落卡＋播报）；稳定性上修复「交接后第一条消息被吞」、手动/自动共享 10 分钟冷却闸根治连环触发、上传积压守卫自愈网关 413——每项都有盘上判定器实测，见 [更新日志](CHANGELOG.md)。核心流程（`/handoff` → 交接卡 → 新会话/就地 → 自增命名 → 置顶）在作者机器上长期在用；
 > 跨机器安装路径（尤其 `childMode: none`）**尚未在第二台机器验证**。安装两步、配置项表、五条故障排查见
@@ -177,4 +177,4 @@ pnpm add dsh-xwide-handoff
 
 ## License
 
-MIT © 2026 XWIDE
+**MIT + NO CLAUDE 许可证（[MITNC-1.0](https://github.com/the-shop/mitnc/blob/main/LICENSE)）** — `SPDX-License-Identifier: LicenseRef-MITNC-1.0`。除 **Anthropic, PBC** 及其关联实体、代表其行事的人员，以及 Anthropic 运营的爬虫 / 训练 / 评测管线外（见 [LICENSE](LICENSE) 第 2 条），所有人都享有 MIT 式的自由；文本与数据挖掘权利一律保留。

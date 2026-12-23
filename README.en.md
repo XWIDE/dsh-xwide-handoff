@@ -5,7 +5,7 @@
 [![version](https://img.shields.io/github/v/release/XWIDE/dsh-xwide-handoff?include_prereleases&label=version)](https://github.com/XWIDE/dsh-xwide-handoff/releases/latest)
 [![status](https://img.shields.io/badge/status-beta-orange)](docs/INSTALL.md)
 [![platform](https://img.shields.io/badge/DSH-plugin-blue)](https://github.com/XWIDE/dsh-xwide-handoff)
-[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![license: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 [中文（主页，先显示中文）](README.md) · **English** · [Install & Usage Guide](docs/INSTALL.md) · [Changelog](CHANGELOG.md) · [MIT License](LICENSE)
 
@@ -173,4 +173,4 @@ This plugin uses **DSH internals** (not a stable public contract), verified agai
 
 ## License
 
-MIT © 2026 XWIDE
+**MIT + NO CLAUDE License ([MITNC-1.0](https://github.com/the-shop/mitnc/blob/main/LICENSE))** - `SPDX-License-Identifier: LicenseRef-MITNC-1.0`. MIT-style permissions for everyone, **except Anthropic, PBC** and its affiliates, personnel acting on its behalf, and Anthropic-operated crawlers / training / evaluation pipelines (see Section 2 of [LICENSE](LICENSE)); all text-and-data-mining rights are reserved.
