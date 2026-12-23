@@ -5,7 +5,7 @@
   "type": "module",
   "main": "./index.js",
   "license": "SEE LICENSE IN LICENSE",
-  "author": "XWIDE",
+  "author": "X-WIDE",
   "homepage": "https://github.com/XWIDE/dsh-xwide-handoff#readme",
   "repository": {
     "type": "git",
@@ -93,7 +93,7 @@
       "en": "Handoff cards + auto-numbered new chats",
       "zh": "交接卡 + 自编号新会话"
     },
-    "author": "XWIDE",
+    "author": "X-WIDE",
     "repository": {
       "type": "git",
       "url": "git+https://github.com/XWIDE/dsh-xwide-handoff.git"
